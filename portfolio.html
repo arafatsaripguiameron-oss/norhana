@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SULAIMAN BSCS MIDTERM EXAM</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-brand">
+            <span class="brand-text">MY PORTFOLIO</span>
+        </div>
+        <div class="nav-links">
+            <a class="nav-link active" data-target="about">
+                <i class="fas fa-user-circle"></i> About
+            </a>
+            <a class="nav-link" data-target="skills">
+                <i class="fas fa-code"></i> Skills
+            </a>
+            <a class="nav-link" data-target="projects">
+                <i class="fas fa-folder-open"></i> Projects
+            </a>
+            <a class="nav-link" data-target="contact">
+                <i class="fas fa-envelope"></i> Contact
+            </a>
+            <button id="logoutBtn" class="logout-btn">
+                <i class="fas fa-sign-out-alt"></i> Logout
+            </button>
+        </div>
+    </nav>
+
+    <div class="portfolio-container">
+
+        <section id="about" class="profile-section active">
+            <div class="profile-glow-wrapper">
+                <img src="86905812-77f6-404b-8d0e-573d64f2c986.jpg" alt="" class="profile-img">
+                <h1>NORHANA M. SULAIMAN</h1>
+                <p class="intro">BS Computer Science | Web Developer</p>
+                <div class="profile-divider"></div>
+                <p class="profile-bio">I’m Norhana Sulaiman, a BS Computer Science student who’s just beginning her coding journey. I know the fundamentals and have hands-on experience with HTML, CSS, and JavaScript excited to build and learn more as I pursue web development!</p>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <h2><i class="fas fa-code"></i> SKILLS</h2>
+            <div class="skills-grid">
+                <div class="skill-item">Basic programming concepts</div>
+                <div class="skill-item">HTML (web content structure)</div>
+                <div class="skill-item">CSS (design and layout styling)</div>
+                <div class="skill-item">JavaScript (web interactivity basics)</div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <h2><i class="fas fa-folder-open"></i> PROJECTS</h2>
+            <div class="projects-grid">
+                <div class="project-item">
+                    <div class="project-icon"><i class="fas fa-id-card"></i></div>
+                    <h3>Personal Bio Page</h3>
+<p>A simple HTML/CSS site displaying my background, with styled text and basic page layout.</p>
+                </div>
+                <div class="project-item">
+                    <div class
+                ="project-icon"><i class="fas fa-mouse-pointer"></i></div>
+                    <h3>Interactive Button Demo</h3>
+                    <p>A JavaScript project where buttons trigger actions like changing text or colors.</p>
+                </div>
+                <div class="project-item">
+                   <div class="project-icon"><i class="fas fa-file-alt"></i></div>
+                    <h3>Basic Form Interface</h3>
+                    <p>A styled form built with HTML and CSS, with simple JS validation for inputs.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <h2><i class="fas fa-envelope"></i> CONTACT INFORMATION</h2>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <p>norhanasulaiman7@gmail.com</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <p>+649354971471</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-facebook-f"></i>
+                    <p><a href="#">Norhana Sulaiman</a></p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>Sapad matanog mag.</p>
+                </div>
+                
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
